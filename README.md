@@ -6,6 +6,8 @@
 
 Hemligheten är tangzhong, en kräm av mjöl och mjölk som hjälper degen att binda vätska. Baksidan är att degen även försöker binda sig till händerna, bordet och allt annat i köket.
 
+![Lussekatterna på galler, tangzhong, rom, saffransdeg och inkråm](kollage.jpg)
+
 ## Ingredienser
 
 Mängderna är uppdelade per moment. Totalt går det åt **795 g Vetemjöl Special** plus lite till utbakningen.
